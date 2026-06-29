@@ -1,6 +1,6 @@
 {
-  "id": "rings-and-running-shoes-misc-module",
-  "title": "Rings & Running Shoes Misc Module",
+  "id": "rings-and-running-shoes-community-playbooks",
+  "title": "Rings & Running Shoes Community Playbooks",
   "version": "1.0.0",
   "manifest": "https://github.com/Gunblazer-42/Rings-and-Running-Shoes-Community-Playbooks/releases/latest/download/module.json",
   "download": "https://github.com/Gunblazer-42/Rings-and-Running-Shoes-Community-Playbooks/releases/download/1.0.0/module.zip",
@@ -10,7 +10,7 @@
   },
   "authors": [
     {
-      "name": "Gunblazer42 (Module Author)",
+      "name": "Gunblazer42 (Module Creator, Cheerleader, Duo)",
       "discord": "Gunblazer42",
       "flags": {}
     },
@@ -19,7 +19,7 @@
       "flags": {}
     },
     {
-      "name": "ChemiQueen (Duo, Cheerleader)",
+      "name": "ChemiQueen (Cheerleader, Duo)",
       "flags": {}
     }
   ],
@@ -28,9 +28,9 @@
   },
   "packs": [
     {
-      "name": "RandRS-Misc",
-      "label": "R&RS Misc. Collection",
-      "path": "packs/RandRS-Misc",
+      "name": "RandRS-community-playbooks",
+      "label": "R&RS Community Playbooks",
+      "path": "packs/RandRS-community-playbooks",
       "type": "Item",
       "system": "pbta",
       "ownership": {

@@ -1,0 +1,5 @@
+2026/06/28-20:17:58.258 14bc Delete type=3 #1
+2026/06/28-20:19:06.474 5b1c Level-0 table #5: started
+2026/06/28-20:19:06.481 5b1c Level-0 table #5: 19277 bytes OK
+2026/06/28-20:19:06.490 5b1c Delete type=0 #3
+2026/06/28-20:19:06.507 5b1c Manual compaction at level-0 from '!folders!5K6gNapfUHGsGdGw' @ 72057594037927935 : 1 .. '!items!zH57mMmc83DkVLkQ' @ 0 : 0; will stop at (end)
